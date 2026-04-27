@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section { 
+    margin: 3rem 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    margin-right: 10px;
+}
+
+.band-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-link a:hover {
+    color: darkgray;
+}
+
+.imagen-borde {
+    width: 80px; 
+}
+
+.events {
+    background-color: #3c3c3c;
+    color: white;
+    padding: 50px;
+}
+
+.about-content {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 50%;
+}
+
+.multimedia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.multimedia img {
+    height: 400px;
+    border: 2px solid white;
+    transition: transform 0.3s;
+}
+
+.multimedia img:hover {
+    transform: scale(1.05);
+}
+footer {
+    text-align: center;
+    padding: 40px;
+    color: gray;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        margin: 2rem 0;
+    }
+}
